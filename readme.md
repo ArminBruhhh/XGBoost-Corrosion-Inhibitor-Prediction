@@ -4,7 +4,7 @@
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0.3-orange.svg)](https://xgboost.readthedocs.io/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[🇮🇷 Persian](README.md) | **🇬🇧 English**
+[🇮🇷 Persian](README.fa.md) | **🇬🇧 English**
 
 > **Machine Learning-Driven Prediction of Pyrimidine Corrosion Inhibition Efficiency Using DFT Quantum Descriptors**
 
